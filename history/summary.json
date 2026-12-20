@@ -5,16 +5,16 @@
     "icon": "https://dhsa.ndhu.edu.tw/var/file/110/1110/msys_1110_5263550_18764.png",
     "slug": "dhsa-rpage",
     "status": "up",
-    "uptime": "93.96%",
+    "uptime": "93.97%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
     "time": 1566,
-    "timeDay": 1604,
-    "timeWeek": 1476,
-    "timeMonth": 1467,
-    "timeYear": 1553,
+    "timeDay": 1755,
+    "timeWeek": 1480,
+    "timeMonth": 1482,
+    "timeYear": 1554,
     "dailyMinutesDown": {
       "2026-06-24": 81,
       "2026-06-23": 115
@@ -26,18 +26,19 @@
     "icon": "https://dhsa.ndhu.edu.tw/var/file/110/1110/msys_1110_5263550_18764.png",
     "slug": "dhsa-api",
     "status": "down",
-    "uptime": "76.61%",
+    "uptime": "76.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "7.38%",
-    "time": 1024,
+    "uptimeYear": "7.11%",
+    "time": 1026,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
-    "timeYear": 905,
+    "timeYear": 906,
     "dailyMinutesDown": {
-      "2026-12-19": 259,
+      "2026-12-20": 240,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -384,7 +385,7 @@
     "icon": "https://dhsa.ndhu.edu.tw/var/file/110/1110/msys_1110_5263550_18764.png",
     "slug": "dhsa-api-ndhu-me",
     "status": "down",
-    "uptime": "10.96%",
+    "uptime": "10.95%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -395,7 +396,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 259,
+      "2026-12-20": 240,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -758,8 +760,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -779,7 +780,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 260,
+      "2026-12-20": 240,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1142,8 +1144,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   },
   {
@@ -1157,11 +1158,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.96%",
-    "time": 1754,
-    "timeDay": 1626,
-    "timeWeek": 1904,
-    "timeMonth": 1663,
-    "timeYear": 1733,
+    "time": 1755,
+    "timeDay": 2019,
+    "timeWeek": 1906,
+    "timeMonth": 1684,
+    "timeYear": 1735,
     "dailyMinutesDown": {
       "2026-06-24": 82,
       "2026-06-23": 110
@@ -1179,9 +1180,9 @@
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.37%",
     "time": 1525,
-    "timeDay": 1806,
-    "timeWeek": 1896,
-    "timeMonth": 2236,
+    "timeDay": 1381,
+    "timeWeek": 1888,
+    "timeMonth": 2245,
     "timeYear": 1501,
     "dailyMinutesDown": {
       "2025-12-30": 32,
@@ -1216,9 +1217,9 @@
     "uptimeMonth": "96.72%",
     "uptimeYear": "99.20%",
     "time": 1207,
-    "timeDay": 1294,
-    "timeWeek": 1219,
-    "timeMonth": 1150,
+    "timeDay": 1412,
+    "timeWeek": 1208,
+    "timeMonth": 1162,
     "timeYear": 1201,
     "dailyMinutesDown": {
       "2025-12-30": 31,
@@ -1250,11 +1251,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.38%",
-    "time": 499,
-    "timeDay": 1252,
-    "timeWeek": 969,
-    "timeMonth": 909,
-    "timeYear": 570,
+    "time": 501,
+    "timeDay": 1160,
+    "timeWeek": 984,
+    "timeMonth": 921,
+    "timeYear": 573,
     "dailyMinutesDown": {
       "2025-12-30": 31,
       "2026-01-22": 29,
@@ -1281,18 +1282,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.elearn.ndhu.edu.tw.ico",
     "slug": "elearn",
     "status": "down",
-    "uptime": "69.02%",
+    "uptime": "68.97%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
-    "time": 695,
+    "time": 690,
     "timeDay": 0,
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-19": 260,
+      "2026-12-20": 240,
+      "2026-12-19": 1440,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -1655,8 +1657,7 @@
       "2025-12-24": 1440,
       "2025-12-23": 1440,
       "2025-12-22": 1440,
-      "2025-12-21": 1440,
-      "2025-12-20": 1440
+      "2025-12-21": 1440
     }
   }
 ]
